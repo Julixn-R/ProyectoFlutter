@@ -1,0 +1,15 @@
+%% Mermaid class diagram for NicoBurguer
+classDiagram
+    direction TB
+    class MenuItem {
+        +String id
+        +String name
+        +String description
+        +int priceCOP
+        +String priceText()
+    }
+    class HomeScreen
+    class MenuScreen
+
+    HomeScreen --> MenuScreen : navigates to
+    MenuScreen --> MenuItem : displays

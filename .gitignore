@@ -1,0 +1,25 @@
+.dart_tool/
+.packages
+.pub/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+# IntelliJ / Android Studio
+.idea/
+*.iml
+# VS Code
+.vscode/
+# Generated files
+gen/
+generated_plugin_registrant.dart
+# iOS
+Pods/
+# Android
+**/local.properties
+.gradle/
+# Misc
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+pubspec.lock

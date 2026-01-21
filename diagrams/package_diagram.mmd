@@ -1,0 +1,20 @@
+%% Mermaid package diagram for NicoBurguer
+packageDiagram
+
+%% Using a simple package-like layout with subgraphs
+subgraph lib
+  subgraph models
+    MenuItem
+  end
+  subgraph screens
+    HomeScreen
+    MenuScreen
+  end
+  subgraph main
+    main
+  end
+end
+
+main --> HomeScreen
+HomeScreen --> MenuScreen
+MenuScreen --> MenuItem
